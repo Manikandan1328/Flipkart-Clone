@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Flipkart Clone</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f1f3f6;
+}
+
+/* Navbar */
+.navbar{
+    background:#2874f0;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+.search-box{
+    width:40%;
+}
+
+.search-box input{
+    width:100%;
+    padding:8px;
+    border:none;
+    border-radius:3px;
+}
+
+/* Products Section */
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    padding:30px;
+}
+
+.card{
+    background:white;
+    padding:15px;
+    border-radius:5px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.card:hover{
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:contain;
+}
+
+.card h4{
+    margin:10px 0;
+}
+
+.price{
+    color:green;
+    font-weight:bold;
+}
+
+button{
+    background:#ff9f00;
+    border:none;
+    padding:8px 12px;
+    margin-top:8px;
+    cursor:pointer;
+    border-radius:3px;
+}
+
+button:hover{
+    background:#fb641b;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="logo">Flipkart</div>
+    <div class="search-box">
+        <input type="text" placeholder="Search for products, brands and more">
+    </div>
+</div>
+
+<div class="products">
+
+    <!-- Product 1 -->
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71d7rfSl0wL._SX679_.jpg">
+        <h4>iPhone 14</h4>
+        <p class="price">₹69,999</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71ZDY57yTQL._SX679_.jpg">
+        <h4>iphone 16 pro max</h4>
+        <p class="price">₹74,999</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61Dw5Z8LzJL._SX679_.jpg">
+        <h4>HP Laptop</h4>
+        <p class="price">₹52,999</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61uA2UVnYWL._SX679_.jpg">
+        <h4>samsung tab</h4>
+        <p class="price">₹4,999</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61RZDb2mQxL._SX679_.jpg">
+        <h4>samsung galaxy s23</h4>
+        <p class="price">₹2,999</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71vFKBpKakL._SX679_.jpg">
+        <h4>lenovoa idea pad</h4>
+        <p class="price">₹1,999</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <!-- Product 7 -->
+    <div class="card">
+        <img src="shopping (1).webp">
+        <h4>Men's Shoes</h4>
+        <p class="price">₹1,499</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <!-- Product 8 -->
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71-3HjGNDUL._SX679_.jpg">
+        <h4>tshirt</h4>
+        <p class="price">₹899</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <!-- Product 9 -->
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61bK6PMOC3L._SX679_.jpg">
+        <h4>iphone 15 pro</h4>
+        <p class="price">₹45,999</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <!-- Product 10 -->
+    <div class="card">
+        <img src="shopping.webp">
+        <h4>sports shoue</h4>
+        <p class="price">₹799</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <!-- Product 11 -->
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71sBtM3Yi5L._SX679_.jpg">
+        <h4>book</h4>
+        <p class="price">₹6,499</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <!-- Product 12 -->
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61pUul1oDlL._SX679_.jpg">
+        <h4>keyboard</h4>
+        <p class="price">₹2,999</p>
+        <button>Add to Cart</button>
+    </div>
+
+</div>
+
+</body>
+</html>
